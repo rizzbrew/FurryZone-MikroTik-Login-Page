@@ -1,0 +1,26 @@
+/* Weight 200 */
+@font-face {
+  font-family: "Be Vietnam Pro";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url("../fonts/bevietnampro-normal-200-latin.woff2") format("woff2");
+}
+
+/* Weight 300 */
+@font-face {
+  font-family: "Be Vietnam Pro";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/bevietnampro-normal-300-latin.woff2") format("woff2");
+}
+
+/* Weight 500 */
+@font-face {
+  font-family: "Be Vietnam Pro";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/bevietnampro-normal-500-latin.woff2") format("woff2");
+}

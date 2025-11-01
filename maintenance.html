@@ -1,0 +1,322 @@
+<!-- =========================================================
+  FurryZone MikroTik Login Page
+  Desain & Konfigurasi oleh: RizzyFuzz (@rizzlogy_)
+  Instagram: https://instagram.com/rizzlogy_
+  WhatsApp : https://wa.me/6289505648501
+ ========================================================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOADING</title>
+  <link rel="shortcut icon" href="./assets/img/favicon.ico" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0a0a0a;
+      color: #e5e5e5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 680px;
+      width: 100%;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .status-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #ef4444;
+      box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.2);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.8;
+        transform: scale(1.1);
+      }
+    }
+
+    .status-text {
+      color: #737373;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+    }
+
+    h1 {
+      color: #ffffff;
+      font-size: 56px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      color: #a3a3a3;
+      font-size: 22px;
+      font-weight: 400;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .description {
+      color: #737373;
+      font-size: 17px;
+      line-height: 1.7;
+      margin-bottom: 40px;
+      max-width: 540px;
+    }
+
+    .time-info {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: #171717;
+      border: 1px solid #2a2a2a;
+      padding: 14px 24px;
+      border-radius: 10px;
+      margin-bottom: 56px;
+    }
+
+    .time-info svg {
+      width: 18px;
+      height: 18px;
+      color: #a3a3a3;
+    }
+
+    .time-label {
+      color: #737373;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .time-value {
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #262626, transparent);
+    }
+
+    .social-section {
+      margin-top: 24px;
+    }
+
+    .social-title {
+      color: #737373;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-link {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      background: #171717;
+      border: 1px solid #262626;
+      transition: all 0.25s ease;
+    }
+
+    .social-link:hover {
+      background: #1f1f1f;
+      border-color: #404040;
+      transform: translateY(-3px);
+    }
+
+    .social-link svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .social-link.facebook svg {
+      color: #1877f2;
+    }
+
+    .social-link.instagram svg {
+      color: #E1306C;
+    }
+
+    .social-link.whatsapp svg {
+      color: #25D366;
+    }
+
+    .footer {
+      margin-top: auto;
+      padding-top: 40px;
+      color: #525252;
+      font-size: 13px;
+      text-align: center;
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 40px;
+      }
+
+      .subtitle {
+        font-size: 19px;
+      }
+
+      .description {
+        font-size: 16px;
+      }
+
+      .time-info {
+        margin-bottom: 40px;
+      } 
+
+      .footer {
+        padding-top: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="status-indicator">
+      <span class="status-dot"></span>
+      <span class="status-text">Maintenance Mode</span>
+    </div>
+
+    <h1 id="maintenance-message">Under Maintenance</h1>
+
+    <p class="subtitle" id="maintenance-description"></p>
+
+    <div class="time-info">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+        <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/>
+      </svg>
+      <span class="time-label">Estimasi</span>
+      <span class="time-value" id="estimated-time"></span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="social-section">
+      <div class="social-title">Hubungi Kami</div>
+      <div class="social-links" id="social-links"></div>
+    </div>
+  </div>
+
+  <div class="footer" id="footer-text"></div>
+
+  <script src="./assets/js/config.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof CONFIG === 'undefined') {
+        console.error('CONFIG not loaded');
+        return;
+      }
+
+      if (CONFIG.brand && CONFIG.brand.title) {
+        document.title = `${CONFIG.brand.title} - MAINTENANCE`;
+      }
+
+      if (CONFIG.maintenance) {
+        document.getElementById('maintenance-message').textContent = CONFIG.maintenance.message || 'Under Maintenance';
+        document.getElementById('maintenance-description').textContent = CONFIG.maintenance.description || 'Sistem WiFi Sedang Dalam Perbaikan';
+        document.getElementById('estimated-time').textContent = CONFIG.maintenance.estimatedTime || '0 jam';
+      }
+
+      const year = new Date().getFullYear();
+      const username = CONFIG.brand && CONFIG.brand.username ? CONFIG.brand.username : 'Admin';
+      document.getElementById('footer-text').innerHTML = `&copy; ${year} ${username}. All rights reserved.`;
+
+      const socialLinksContainer = document.getElementById('social-links');
+      let socialHTML = '';
+
+      if (CONFIG.social) {
+        if (CONFIG.social.fb && CONFIG.social.fb.enabled) {
+          socialHTML += `
+            <a href="${CONFIG.social.fb.url}" target="_blank" class="social-link facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"/>
+              </svg>
+            </a>
+          `;
+        }
+
+        if (CONFIG.social.ig && CONFIG.social.ig.enabled) {
+          socialHTML += `
+            <a href="${CONFIG.social.ig.url}" target="_blank" class="social-link instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/>
+              </svg>
+            </a>
+          `;
+        }
+
+        if (CONFIG.social.wa && CONFIG.social.wa.enabled) {
+          socialHTML += `
+            <a href="${CONFIG.social.wa.url}" target="_blank" class="social-link whatsapp">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/>
+              </svg>
+            </a>
+          `;
+        }
+      }
+
+      if (socialHTML) {
+        socialLinksContainer.innerHTML = socialHTML;
+      } else {
+        document.querySelector('.social-section').style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>

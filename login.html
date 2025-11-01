@@ -1,0 +1,461 @@
+<!-- =========================================================
+  FurryZone MikroTik Login Page
+  Desain & Konfigurasi oleh: RizzyFuzz (@rizzlogy_)
+  Instagram: https://instagram.com/rizzlogy_
+  WhatsApp : https://wa.me/6289505648501
+ ========================================================= -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="RizzyFuzz" />
+    <meta http-equiv="pragma" content="no-cache" />
+    <meta http-equiv="expires" content="-1" />
+    <meta name="theme-color" content="#18181a" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <link rel="shortcut icon" href="./assets/img/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/bool.css" />
+    <link rel="stylesheet" href="./assets/css/login.css" />
+    <link rel="stylesheet" href="./assets/css/fontsvie.css" />
+    <script src="./assets/js/sweetalert.min.js"></script>
+    <title>LOADING</title>
+</head>
+<body>
+  
+    $(if chap-id)
+    <form name="sendin" action="$(link-login-only)" method="post">
+        <input type="hidden" name="username" />
+        <input type="hidden" name="password" />
+        <input type="hidden" name="dst" value="$(link-orig)" />
+        <input type="hidden" name="popup" value="true" />
+    </form>
+    <script src="./assets/js/md5.js"></script>
+    <script>
+      function doLogin() {
+        document.sendin.username.value = document.activeForm.username.value;
+        document.sendin.password.value = hexMD5(
+          "$(chap-id)" +
+          document.activeForm.password.value +
+          "$(chap-challenge)"
+        );
+        document.sendin.submit();
+        return false;
+      }
+    </script>
+    $(endif)
+
+    <div id="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <div class="section">
+        <div class="container">
+            <div class="row full-height justify-content-center">
+                <div class="col-12 text-center align-self-center py-5">
+                    <div class="section pb-5 pt-5 pt-sm-2 text-center">
+                        <h6 class="mb-0 pb-3"><span>Voucher</span><span>Member</span></h6>
+                        <input class="checkbox" type="checkbox" id="reg-log" name="reg-log"/>
+                        <label for="reg-log"></label>
+                        <div class="card-3d-wrap mx-auto">
+                            <div class="card-3d-wrapper">
+                                <div class="card-front">
+                                    <div class="center-wrap">
+                                        <div class="section text-center">
+                                            <div class="logo">
+                                                <img src="./assets/img/logo.png" alt="Logo" />
+                                            </div>
+                                            <h4 class="mb-0 pb-3">LOGIN PORTAL</h4>
+
+                                            $(if error)
+                                            <p id="mikrotikError" style="display:none;">$(error)</p>
+                                            $(endif) 
+                                             
+                                            <form class="custom-fields" name="login" autocomplete="off" action="$(link-login-only)" method="post" $(if chap-id) onSubmit="return doLogin()" $(endif)>
+                                                <input type="hidden" name="dst" value="$(link-orig)" />
+                                                <input type="hidden" name="popup" value="true" />
+                                                <div class="form-group">
+                                                    <input type="text" name="username" class="form-style" placeholder="Kode Voucher" id="loginInput" autocomplete="off" />
+                                                    <div class="input-icon">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><line x1="96" y1="56" x2="96" y2="200" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M24,160a32,32,0,0,0,0-64V64a8,8,0,0,1,8-8H224a8,8,0,0,1,8,8V96a32,32,0,0,0,0,64v32a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                                    </div>
+                                                </div>
+                                                <input type="hidden" name="password" id="voucherPassword" />
+                                                <button class="btn mt-4" type="submit" onclick="return validateVoucher()">Login</button>
+                                                
+                                                <div class="extra-buttons">
+                                                <button id="infoShowUsage" class="btn" type="button">Cara Pakai</button>
+                                                <button id="infoVoucher" class="btn" type="button">List Paket</button>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-back">
+                                    <div class="center-wrap">
+                                        <div class="section text-center">
+                                            <div class="logo">
+                                                 <img src="./assets/img/logo.png" alt="Logo" />
+                                            </div>
+                                            <h4 class="mb-0 pb-3">LOGIN PORTAL</h4>
+                                            
+                                            $(if error)
+                                            <p id="mikrotikError" style="display:none;">$(error)</p>
+                                            $(endif)
+
+                                            <form class="custom-fields" name="login2" autocomplete="off" action="$(link-login-only)" method="post" $(if chap-id) onSubmit="return doLogin()" $(endif)>
+                                                <input type="hidden" name="dst" value="$(link-orig)" />
+                                                <input type="hidden" name="popup" value="true" />
+                                                <div class="form-group">
+                                                    <input type="text" name="username" class="form-style" placeholder="Masukkan Username" id="logname" autocomplete="off" />
+                                                    <div class="input-icon">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none" /><circle cx="128" cy="96" r="64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><path d="M32,216c19.37-33.47,54.55-56,96-56s76.63,22.53,96,56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /></svg>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group mt-2">
+                                                    <input type="password" name="password" class="form-style" placeholder="Masukkan Password" id="logpass" autocomplete="off" />
+                                                    <div class="input-icon">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none" /><line x1="40" y1="56" x2="40" y2="200" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="112" y1="96" x2="112" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="81.57" y1="118.11" x2="112" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="93.19" y1="153.89" x2="112" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="130.81" y1="153.89" x2="112" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="142.43" y1="118.11" x2="112" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="208" y1="96" x2="208" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="177.57" y1="118.11" x2="208" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="189.19" y1="153.89" x2="208" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="226.81" y1="153.89" x2="208" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /><line x1="238.43" y1="118.11" x2="208" y2="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" /></svg>
+                                                    </div>
+                                                </div>
+                                                <button class="btn mt-4" type="submit" onclick="return validateMember()">Login</button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>               
+                    </div>
+                </div>
+            </div>
+            
+
+        </div>
+    </div>
+
+    <script src="./assets/js/config.js"></script>
+    <script src="./assets/js/loader.js"></script>
+    <script>
+  const phoneNumber = CONFIG.phoneNumber;
+  const year = new Date().getFullYear();
+
+  const showUsage = () => {
+    Swal.fire({
+      title: "Cara Pakai Voucher",
+      icon: "question",
+      html: `
+        <ol style='text-align:left;'>
+          <li>Hubungkan perangkat kamu ke jaringan WiFi <b>${CONFIG.wifi.ssid}</b>.</li>
+          <li>Buka browser lalu ketikan <b>${CONFIG.wifi.protocol}://${CONFIG.wifi.dns}</b> untuk masuk ke halaman login.</li>
+          <li>Masukkan kode voucher atau username dan password di kolom yang tersedia.</li>
+          <li>Klik tombol <b>Login</b> dan tunggu hingga terhubung.</li>
+        </ol>
+      `,
+      showConfirmButton: false,
+      showCancelButton: false,
+      background: "#2a2b38",
+      color: "#ffffff",
+    });
+  }
+
+  const showVoucherMenu = () => {
+    Swal.fire({
+      title: "List Voucher",
+      html: `
+        <p>Pilih Paket Voucher Sesuai Kebutuhan Kamu</p>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:15px;">
+          <button id="voucher1" class="swal2-confirm swal2-styled" style="background:#ffeba7;color:#1f2029;">
+            Voucher ${CONFIG.voucher[1].durasi} - ${CONFIG.hargaLogin[1]}
+          </button>
+          <button id="voucher2" class="swal2-confirm swal2-styled" style="background:#ffeba7;color:#1f2029;">
+            Voucher ${CONFIG.voucher[2].durasi} - ${CONFIG.hargaLogin[2]}
+          </button>
+          <button id="voucher3" class="swal2-confirm swal2-styled" style="background:#ffeba7;color:#1f2029;">
+            Voucher ${CONFIG.voucher[3].durasi} - ${CONFIG.hargaLogin[3]}
+          </button>
+
+          $(if trial == 'yes')
+          <button id="trialBtn" class="swal2-confirm swal2-styled" style="background:#ffeba7;color:#1f2029;">
+            Coba Gratis Sekarang!
+          </button>
+          $(endif)
+        </div>
+      `,
+      showConfirmButton: false,
+      showCancelButton: false,
+      background: "#2a2b38",
+      color: "#ffeba7",
+    });
+
+    setTimeout(() => {
+      const btn1 = document.getElementById("voucher1");
+      const btn2 = document.getElementById("voucher2");
+      const btn3 = document.getElementById("voucher3");
+      const trialBtn = document.getElementById("trialBtn");
+
+      if (btn1) {
+        btn1.addEventListener("click", (e) => {
+          e.preventDefault();
+          handleVoucher(CONFIG.textOrder[1], 1);
+        });
+      }
+      if (btn2) {
+        btn2.addEventListener("click", (e) => {
+          e.preventDefault();
+          handleVoucher(CONFIG.textOrder[2], 2);
+        });
+      }
+      if (btn3) {
+        btn3.addEventListener("click", (e) => {
+          e.preventDefault();
+          handleVoucher(CONFIG.textOrder[3], 3);
+        });
+      }
+
+      if (trialBtn) {
+        trialBtn.addEventListener("click", (e) => {
+          e.preventDefault();
+          window.location.href = "$(link-login-only)?dst=$(link-orig-esc)&username=T-$(mac-esc)";
+        });
+      }
+    }, 300);
+  };
+
+  const getVoucherPreview = (paketNumber) => {
+    const voucherData = CONFIG.voucher[paketNumber];
+    const price = CONFIG.hargaLogin[paketNumber];
+    
+    return `
+      <div style="width: 280px; margin: 20px auto; border-radius: 12px; background: #fff; overflow: hidden; border: 1.5px solid #ddd; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: linear-gradient(90deg, #ffffff, #f9f9f9); border-bottom: 1px solid #eee;">
+          <span style="font-weight: 800; color: #0077cc; font-size: 16px;">${CONFIG.brand.title}</span>
+          <span style="font-weight: 800; color: #0077cc;">${price}</span>
+        </div>
+        <div style="padding: 15px; font-size: 14px; color: #333;">
+          <div style="text-align: center; margin: 15px 0;">
+            <div style="display: inline-block; padding: 8px 16px; background: #f0f7ff; border-radius: 8px; border: 2px dashed #0077cc;">
+              <span style="font-size: 24px; font-weight: 700; color: #0077cc; letter-spacing: 2px;">XXXX-XXXX</span>
+            </div>
+          </div>
+          <div style="margin-top: 15px; text-align: left; font-size: 13px;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+              <span style="color: #666;">Data Limit:</span>
+              <span style="font-weight: 600; color: #0077cc;">${voucherData.durasi}</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+              <span style="color: #666;">Speed:</span>
+              <span style="font-weight: 600; color: #0077cc;">${voucherData.speed}</span>
+            </div>
+            <div style="display: flex; justify-content: space-between;">
+              <span style="color: #666;">Tier:</span>
+              <span style="font-weight: 600; color: #0077cc;">${voucherData.role}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  };
+
+  const handleVoucher = async (textDefault, paketNumber) => {
+    
+    Swal.close();
+    
+    const voucherPreview = getVoucherPreview(paketNumber);
+    
+    const { value: text, dismiss } = await Swal.fire({
+      title: "Preview Pesanan",
+      html: `
+        ${voucherPreview}
+        <div style="margin-top: 20px;">
+          <input type="text" id="orderText" class="swal2-input" value="${textDefault || ''}" placeholder="Masukan text pesanan" style="width: 85%; margin: 0 auto; padding: 10px; font-size: 14px;">
+        </div>
+      `,
+      showCancelButton: true,
+      confirmButtonText: "Kirim ke WhatsApp",
+      cancelButtonText: "Batal",
+      background: "#2a2b38",
+      color: "#ffeba7",
+      width: '400px',
+      preConfirm: () => {
+        const value = document.getElementById('orderText').value;
+        if (!value) {
+          Swal.showValidationMessage('Masukan Text Pesanan');
+          return false;
+        }
+        return value;
+      }
+    });
+
+    if (dismiss === Swal.DismissReason.cancel) { 
+      showVoucherMenu(); 
+      return; 
+    }
+    
+    if (text) {
+      const url = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(text)}`;
+      Swal.fire({
+        icon: "success",
+        title: "Pesanan Siap!",
+        html: `<a href="${url}" target="_blank" class="wa-link">Klik Disini Untuk Order Via WhatsApp</a><br>`,
+        showConfirmButton: false,
+        background: "#2a2b38",
+        color: "#ffeba7",
+      });
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", function() {
+    const infoVoucherEl = document.getElementById("infoVoucher");
+    if (infoVoucherEl) {
+      infoVoucherEl.addEventListener("click", (e) => {
+        e.preventDefault();
+        showVoucherMenu();
+      });
+    }
+
+    const infoShowUsage = document.getElementById("infoShowUsage");
+    if (infoShowUsage) {
+      infoShowUsage.addEventListener("click", (e) => {
+        e.preventDefault();
+        showUsage();
+      });
+    }
+
+    document.title = `${CONFIG.brand.title} - LOGIN`;
+
+    const err = document.getElementById("mikrotikError");
+    const err2 = document.getElementById("mikrotikError2");
+    
+    if (err && err.textContent.trim() !== "") {
+      if (typeof Swal !== 'undefined') {
+        Swal.fire({
+          toast: true,
+          icon: "error",
+          title: err.textContent.trim(),
+          position: "top-end",
+          showConfirmButton: false,
+          timer: 4000,
+          timerProgressBar: false,
+          background: "#2a2b38",
+          color: "#ffeba7",
+        });
+      }
+      err.style.display = "none";
+    }
+    
+    if (err2 && err2.textContent.trim() !== "") {
+      if (typeof Swal !== 'undefined') {
+        Swal.fire({
+          toast: true,
+          icon: "error",
+          title: err2.textContent.trim(),
+          position: "top-end",
+          showConfirmButton: false,
+          timer: 4000,
+          timerProgressBar: false,
+          background: "#2a2b38",
+          color: "#ffeba7",
+        });
+      }
+      err2.style.display = "none";
+    }
+  });
+
+  const style = document.createElement("style");
+  style.innerHTML = `
+    .wa-link {
+      display: inline-block;
+      margin-top: 10px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #25D366;
+      border: none !important;
+      transition: color 0.2s;
+    }
+    .wa-link:hover {
+      color: #128C7E;
+    }
+  `;
+  document.head.appendChild(style);
+
+  const loginInput = document.getElementById("loginInput");
+  const voucherPassword = document.getElementById("voucherPassword");
+  if (loginInput && voucherPassword) {
+    loginInput.addEventListener("input", () => { 
+      voucherPassword.value = loginInput.value; 
+    });
+  }
+
+  function validateVoucher() {
+    const loginInput = document.getElementById("loginInput");
+    if (!loginInput || loginInput.value.trim() === "") {
+      if (typeof Swal !== 'undefined') {
+        Swal.fire({
+          toast: true,
+          icon: "error",
+          title: "Masukkan Kode Voucher",
+          position: "top-end",
+          showConfirmButton: false,
+          timer: 3000,
+          background: "#2a2b38",
+          color: "#ffeba7"
+        });
+      } else {
+        alert("Masukkan Kode Voucher");
+      }
+      return false;
+    }
+    document.activeForm = document.forms["login"];
+    return true;
+  }
+
+  function validateMember() {
+    const username = document.getElementById("logname");
+    const password = document.getElementById("logpass");
+    
+    if (!username || username.value.trim() === "") {
+      if (typeof Swal !== 'undefined') {
+        Swal.fire({
+          toast: true,
+          icon: "error",
+          title: "Masukkan Username",
+          position: "top-end",
+          showConfirmButton: false,
+          timer: 3000,
+          background: "#2a2b38",
+          color: "#ffeba7"
+        });
+      } else {
+        alert("Masukkan Username");
+      }
+      return false;
+    }
+    
+    if (!password || password.value.trim() === "") {
+      if (typeof Swal !== 'undefined') {
+        Swal.fire({
+          toast: true,
+          icon: "error",
+          title: "Masukkan Password",
+          position: "top-end",
+          showConfirmButton: false,
+          timer: 3000,
+          background: "#2a2b38",
+          color: "#ffeba7"
+        });
+      } else {
+        alert("Masukkan Password");
+      }
+      return false;
+    }
+    
+    document.activeForm = document.forms["login2"];
+    return true;
+  }
+
+    if (typeof CONFIG !== 'undefined' && CONFIG.maintenance && CONFIG.maintenance.enabled) {
+    window.location.href = 'maintenance.html';
+  }
+</script>
+</body>
+</html>
