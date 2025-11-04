@@ -4,7 +4,7 @@ Halaman login hotspot untuk **MikroTik Router**, dibuat agar tampilan autentikas
 Semua pengaturan utama (seperti nama, warna, paket, harga, dan kontak) dapat dikonfigurasi langsung melalui file `config.js`.
 
 ## Fitur
-- Desain responsif dan ringan
+- Desain 3D login page responsif dan ringan
 - Branding mudah diatur lewat `config.js`
 - Tampilan halaman login, status, dan logout sudah terintegrasi
 - Mendukung mode maintenance dan tautan sosial media
