@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64" role="img" aria-label="kijanilink">
+  <defs>
+    <linearGradient id="lk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffce7a"/>
+      <stop offset="0.52" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ff531f"/>
+    </linearGradient>
+    <filter id="lg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#lg)">
+    <rect x="8" y="14" width="9" height="36" rx="4.5" fill="url(#lk)"/>
+    <path d="M14 28 C 22 20, 30 17, 46 18" fill="none" stroke="url(#lk)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M14 32 C 22 40, 30 43, 46 42" fill="none" stroke="url(#lk)" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="30" cy="30" r="7.5" fill="#ffd27a"/>
+    <circle cx="30" cy="30" r="2.6" fill="#fff6e2"/>
+  </g>
+  <text x="66" y="42" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" letter-spacing="1" fill="#f5f5f5">KIJANI</text>
+  <text x="166" y="42" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" letter-spacing="1" fill="#ff7a2f">LINK</text>
+</svg>
