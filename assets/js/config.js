@@ -27,10 +27,11 @@
       },
 
       // 🎟️ Voucher packages (duration, speed & tier)
+      // `durasi` is duration, `speed` is speed, `role` is tier
       voucher: {
-        1: { durasi: "2 Jam", speed: "5Mbps", role: "Bronze" },
-        2: { durasi: "1 Hari", speed: "10Mbps", role: "Silver" },
-        3: { durasi: "1 Minggu", speed: "20Mbps", role: "Gold" },
+        1: { durasi: "2 Hours", speed: "5Mbps", role: "Bronze" },
+        2: { durasi: "1 Day", speed: "10Mbps", role: "Silver" },
+        3: { durasi: "1 Week", speed: "20Mbps", role: "Gold" },
       },
 
       // 💰 Prices shown on the LOGIN page
@@ -83,11 +84,11 @@
     // ✅ Expose to the global scope
     if (typeof window !== 'undefined') {
       window.CONFIG = CONFIG;
-      console.log("✅ CONFIG berhasil dimuat!");
+      console.log("✅ CONFIG loaded successfully!");
     }
   } catch (error) {
     console.error(
-      "⚠️ config.js sedang error — coba periksa lagi!\nDetail error:",
+      "⚠️ config.js error — please check it again!\nDetail error:",
       error
     );
   }

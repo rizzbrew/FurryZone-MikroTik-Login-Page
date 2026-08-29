@@ -176,23 +176,23 @@ document.addEventListener("DOMContentLoaded", () => {
       const voucherPreview = getVoucherPreview(paketNumber);
 
       const { value: text, dismiss } = await Swal.fire({
-        title: "Preview Pesanan",
+        title: "Order Preview",
         html: `
           ${voucherPreview}
           <div style="margin-top: 20px;">
-            <input type="text" id="orderText" class="swal2-input" value="${defaultText || ""}" placeholder="Masukan text pesanan" style="width: 85%; margin: 0 auto; padding: 10px; font-size: 14px;">
+            <input type="text" id="orderText" class="swal2-input" value="${defaultText || ""}" placeholder="Enter your message" style="width: 85%; margin: 0 auto; padding: 10px; font-size: 14px;">
           </div>
         `,
         showCancelButton: true,
-        confirmButtonText: "Kirim ke WhatsApp",
-        cancelButtonText: "Batal",
+        confirmButtonText: "Send via WhatsApp",
+        cancelButtonText: "Cancel",
         background: "#101014",
         color: "#ff8a3d",
         width: "400px",
         preConfirm: () => {
           const value = document.getElementById("orderText").value;
           if (!value) {
-            Swal.showValidationMessage("Masukan Text Pesanan");
+            Swal.showValidationMessage("Please enter a message");
             return false;
           }
           return value;
@@ -208,8 +208,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         Swal.fire({
           icon: "success",
-          title: "Pesanan Siap!",
-          html: `<a href="${url}" target="_blank" class="wa-link">Klik Disini Untuk Order Via WhatsApp</a><br>`,
+          title: "Order Ready!",
+          html: `<a href="${url}" target="_blank" class="wa-link">Click here to order via WhatsApp</a><br>`,
           showConfirmButton: false,
           background: "#101014",
           color: "#ff8a3d",
