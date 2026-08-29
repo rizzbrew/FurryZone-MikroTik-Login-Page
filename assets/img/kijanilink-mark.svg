@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="kijanilink">
+  <defs>
+    <linearGradient id="kk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffce7a"/>
+      <stop offset="0.52" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ff531f"/>
+    </linearGradient>
+    <radialGradient id="node" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#fff4d6"/>
+      <stop offset="0.4" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#ff8a3d"/>
+    </radialGradient>
+    <filter id="kkGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#kkGlow)">
+    <!-- vertical spine -->
+    <rect x="52" y="34" width="20" height="152" rx="10" fill="url(#kk)"/>
+    <!-- upper sweeping arc -->
+    <path d="M66 100 C 92 68, 128 56, 176 60" fill="none" stroke="url(#kk)" stroke-width="20" stroke-linecap="round"/>
+    <!-- lower sweeping arc -->
+    <path d="M66 122 C 92 154, 128 166, 176 162" fill="none" stroke="url(#kk)" stroke-width="20" stroke-linecap="round"/>
+    <!-- connecting thin link line -->
+    <path d="M66 100 L 176 162 M66 122 L 176 60" fill="none" stroke="#ffb257" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+    <!-- center node -->
+    <circle cx="108" cy="111" r="20" fill="url(#node)"/>
+    <circle cx="108" cy="111" r="7" fill="#fff6e2"/>
+  </g>
+</svg>

@@ -1,90 +1,94 @@
 // ===============================
-// ⚙️ KONFIGURASI UTAMA HOTSPOT
+// ⚙️ KIJANILINK HOTSPOT CONFIG
 // ===============================
+// ▸ Edit the values below to match your business.
+// ▸ This file is loaded by every hotspot page and keeps the
+//   whole design customised from one place.
 
 (function() {
   try {
     const CONFIG = {
-      // 📞 Nomor WhatsApp utama untuk kontak atau pembelian voucher
-      phoneNumber: "6289505648501",
+      // 📞 WhatsApp number (international format, no "+") — used for ordering vouchers
+      phoneNumber: "254700000000",
 
-      // 🏷️ Informasi Branding (Logo, Nama, dan Identitas)
+      // 🏷️ Branding
       brand: {
-        title: "FURRYZONE", // 🔹 Tulisan besar pada logo utama
-        titleY: "FurryZone", // 🔹 Nama custom yang muncul di footer & dashboard
-        subtitle: "furry.ids", // 🔹 Tulisan kecil di bawah logo
-        username: "RizzyFuzz", // 🔹 Nama user/admin yang tampil di samping foto profil
+        title: "KIJANILINK",          // large wordmark
+        titleY: "kijanilink",         // friendly casing used in the dashboard footer
+        subtitle: "Fast • Reliable • Affordable", // tagline under the logo
+        username: "KijaniLink",       // admin name used on the profile chip
       },
 
-      // 🌐 Konfigurasi jaringan hotspot
+      // 🌐 Hotspot network details
       wifi: {
-        protocol: "http", // 🔹 Protokol akses hanya (http) 
-        dns: "furry.ids", // 🔹 Domain / DNS hotspot
-        ssid: "FurryZone", // 🔹 SSID jaringan hotspot (SSID / identitas Mikrotik)
+        protocol: "http",
+        dns: "kijanilink.net",
+        ssid: "kijanilink",
       },
 
-      // 🎟️ Paket voucher beserta detail durasi, kecepatan, dan role-nya
+      // 🎟️ Voucher packages (duration, speed & tier)
+      // `durasi` is duration, `speed` is speed, `role` is tier
       voucher: {
-        1: { durasi: "5 Jam", speed: "2Mbps", role: "Silver" }, // 🕒 Paket 1: 5 jam, 2 Mbps, Silver
-        2: { durasi: "24 Jam", speed: "5Mbps", role: "Gold" }, // 🕐 Paket 2: 24 jam, 5 Mbps, Gold
-        3: { durasi: "1 Bulan", speed: "10Mbps", role: "Platinum" }, // 🗓️ Paket 3: 1 bulan, 10 Mbps, Platinum
+        1: { durasi: "2 Hours", speed: "5Mbps", role: "Bronze" },
+        2: { durasi: "1 Day", speed: "10Mbps", role: "Silver" },
+        3: { durasi: "1 Week", speed: "20Mbps", role: "Gold" },
       },
 
-      // 💰 Harga yang ditampilkan di halaman LOGIN
+      // 💰 Prices shown on the LOGIN page
       hargaLogin: {
-        1: "Rp3.000", // 💵 Harga untuk Paket 1 (5 Jam)
-        2: "Rp5.000", // 💵 Harga untuk Paket 2 (24 Jam)
-        3: "Rp100.000", // 💵 Harga untuk Paket 3 (1 Bulan)
+        1: "KSh 20",
+        2: "KSh 50",
+        3: "KSh 200",
       },
 
-      // 💵 Harga yang ditampilkan di halaman DASHBOARD
+      // 💸 Compact prices shown on the STATUS / DASHBOARD page
       hargaDashboard: {
-        1: "3K", // 💸 Harga ringkas Paket 1 (5 Jam)
-        2: "5K", // 💸 Harga ringkas Paket 2 (24 Jam)
-        3: "100K", // 💸 Harga ringkas Paket 3 (1 Bulan)
+        1: "20",
+        2: "50",
+        3: "200",
       },
 
-      // 💬 Text order WhatsApp untuk setiap paket
+      // 💬 Pre-filled WhatsApp order message for each package
       textOrder: {
-        1: "Permisi, Mau Order Voucher (5 Jam 3K) Bisa?",
-        2: "Permisi, Mau Order Voucher (24 Jam 5K) Bisa?",
-        3: "Permisi, Mau Order Voucher (1 Bulan 100K) Bisa?",
-        default: "Permisi, Mau Order Voucher (Paket) Bisa?"
+        1: "Hello, I would like to order a Voucher (2 Hours - KSh 20). Is it available?",
+        2: "Hello, I would like to order a Voucher (1 Day - KSh 50). Is it available?",
+        3: "Hello, I would like to order a Voucher (1 Week - KSh 200). Is it available?",
+        default: "Hello, I would like to order a Voucher. Is it available?",
       },
 
-      // 📱 Konfigurasi Social Media
+      // 📱 Social media links (set enabled:false to hide)
       social: {
         fb: {
-          enabled: true, // 🔹 Set false untuk menyembunyikan Facebook
-          url: "https://facebook.com/rizbrew"
+          enabled: true,
+          url: "https://facebook.com/kijanilink",
         },
         ig: {
-          enabled: true, // 🔹 Set false untuk menyembunyikan Instagram
-          url: "https://instagram.com/rizzlogy_"
+          enabled: true,
+          url: "https://instagram.com/kijanilink",
         },
         wa: {
-          enabled: true, // 🔹 Set false untuk menyembunyikan WhatsApp Channel
-          url: "https://whatsapp.com/channel/0029VbA9x4H7tkOvYq6g4w1v"
-        }
+          enabled: true,
+          url: "https://whatsapp.com/channel/kijanilink",
+        },
       },
 
-      // 🛠️ Mode Maintenance
+      // 🛠️ Maintenance mode (set enabled:true to switch the hotspot into maintenance)
       maintenance: {
-        enabled: false, // 🔹 Set true untuk mengaktifkan mode maintenance
-        message: "Under Maintenance", // 💬 Pesan utama 
-        description: "Kami Sedang Melakukan Pemeliharaan Sistem Untuk Meningkatkan Layanan WiFi Voucher Kami.", // 📝 Deskripsi detail
-        estimatedTime: "1 Hari", // ⏱️ Estimasi waktu selesai
-      }
+        enabled: false,
+        message: "Under Maintenance",
+        description: "We are upgrading kijanilink hotspot to give you a faster, smoother connection. Hang tight!",
+        estimatedTime: "1 Hour",
+      },
     };
 
-    // ✅ Export ke window object agar bisa diakses global
+    // ✅ Expose to the global scope
     if (typeof window !== 'undefined') {
       window.CONFIG = CONFIG;
-      console.log("✅ CONFIG berhasil dimuat!");
+      console.log("✅ CONFIG loaded successfully!");
     }
   } catch (error) {
     console.error(
-      "⚠️ config.js sedang error — coba periksa lagi!\nDetail error:",
+      "⚠️ config.js error — please check it again!\nDetail error:",
       error
     );
   }

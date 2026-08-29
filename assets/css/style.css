@@ -5,7 +5,7 @@
   --c-gray-600: #313131;
   --c-gray-500: #969593;
   --c-gray-400: #a6a6a6;
-  --c-gray-300: #ffeba7;
+  --c-gray-300: #ff8a3d;
   --c-gray-200: #f1f1f1;
   --c-gray-100: #ffffff;
   --c-white: var(--c-gray-100);
@@ -30,7 +30,7 @@ body {
   line-height: 1.5;
   min-height: 100vh;
   font-family: "Be Vietnam Pro", sans-serif;
-  background-color: #1f2029;
+  background-color: #0e0e13;
   color: #c4c3ca;
   display: flex;
   padding-top: 3vw;
@@ -757,7 +757,7 @@ a {
   content: "";
   position: absolute;
   inset: 0;
-  background: conic-gradient(#0000 35%, #0b486b, #0000 65%);
+  background: conic-gradient(#0000 35%, #ff6a2b, #0000 65%);
   animation: l7 1.5s linear infinite;
 }
 @keyframes l7 {
@@ -771,7 +771,7 @@ a {
   left: 0;
   height: 100vh;
   width: 100%;
-  background: #1f2029;
+  background: #0e0e13;
   display: flex;
   align-items: center;
   justify-content: center;

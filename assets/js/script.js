@@ -41,17 +41,17 @@ function showContactInfo() {
       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAACAAAAAgAAgMAAADPyTujAAAACVBMVEVHcEz///8Ay/PqdM4BAAAAAXRSTlMAQObYZgAADdVJREFUeNrs3EEOgyAARFHSO84lOWU3bkxK0Apom/fWNqnkR3ZTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIDP0uBk7j+fl+N/LgEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAmCRnORcPvMFQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAAJgpGzsB+/OwD4ArAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAT5KLnIN9AFwBCAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgACYL4N4f18ABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIgHkymPf2BUAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABCAABIAAYJ5N5b18ABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAAATgCASAABIAAEABcl0W8ry8AAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAAQgAASAABAAAkAACAABwPfSUTb2AfbvYR8AVwACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAJ64D7BqJ6A2PGUXwD4ArgAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAANwhDb3np+8EdJSOVf/XPgCuAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAArJCGo78rJ43bCdibvQtgHwBXAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAA/mEfoHaM/p+1IRv7ALgCEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAFgH6CU1nN1sJxkHwBXAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAA7AMcf74elB9hHwBXAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEwJudO8ZRIAaiKNiX9CU5JYkTAqs1wu1pmKpwxY4APdkRXwAIAAEgAASAABAAP7UPkLj6evsATgAEgAAQAAJAAAgAASAABIAAEAACQAAIQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAKAU/sA+f/bB3ACIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAAAkAACAABIAAEgAAQANTtAzx9JyAm+wC4AhAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAAB8H/7APnz7AM4ARAAAkAACAABIAAEgAAQAAJAAAgAASAABIAABOArEAACQAAIAAEgAASAABAAAkAACAABwP59gPXfP8VFo5X889sHwBWAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACID++wC5iE+vhVgYTdkHwBWAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACIDO+wDbdgISo7mY7APgCkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEwJN2AsZkF8AJgAAQAAJAAAgAASAABIAAEAACQAAIAAEIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAHB+H6D2Oflz7QPgCkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgJ2Aqt/156rfz7ef2wmAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAAB0GkfYBwWU+0uQM4+AK4ABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAB0NJro/v6cAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEACdnPm9f/76u/cEnAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAnY3NYqHqefYBcAUgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAsAuwPM4ARAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIADsANgNcAIgAASAABAAAkAAAvAVCAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAoDOOwExFby+lBMAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAAC4A67fiffdR9g1+d1AiAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQACcMDY7/b66fg9OAN7s3DEOgzAMQFEu6ftfpWOGDgQFO454b65IKn2ZCQsAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABCAABABf2BOw55x1JgACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAARAhUiSff7u/2cCIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAFQIXmECIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAANgX0I8JgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAAWBvQB8mAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIB9AMMp9zQBEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAOwJiLAXwARAAAgAASAABIAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAAWBdFdp9vAiAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQADYGzAv+/kmAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIB9Af32A5gACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAPyLJkwABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAN/7D1X7ArLvYQIgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAAnKj2+/xh97kmAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABMBJYtE1Kft59gPgFYAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAHsB5rmvCYAAEAACQAAIAAEgAASAABAAAkAACAABCAABIAAEgAAQAAJAAAgAASAABIAAEAACQACwLoqdck8TAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAqCT2OTp/ewHwCsAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAD2A+S5O+8aHv3OfgC8AhAAAkAACAABIAAEgAD4tXPvKACEMAAF739ry1QSoihKZkrZX/FItxEAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAFgX8C+6nuS8+PfawIgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAAdNwbEPfdPM+ZAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAD2BLy7H8AEQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAAKD6X3+YXb/6fBMAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPjQA2qrz0gXacJ4AAAAASUVORK5CYII=",
     imageWidth: 200,
     imageHeight: 200,
-    imageAlt: "RizzyFuzz Logo",
-    background: "#2a2b38",
+    imageAlt: "kijanilink Logo",
+    background: "#101014",
     color: "#f1f1f1",
     showCloseButton: false,
     showConfirmButton: false,
     html: `
     <div style="text-align: center; font-size: 15px; font-weight: 500; color:#f1f1f1;">
       &copy; ${new Date().getFullYear()}
-      <a href="https://rizzy.eu.org" target="_blank" 
-         style="color:#ffeba7; text-decoration:none; border:none !important; outline:none !important; box-shadow:none !important;">
-         RizzyFuzz
+      <a href="https://kijanilink.net" target="_blank" 
+         style="color:#ff8a3d; text-decoration:none; border:none !important; outline:none !important; box-shadow:none !important;">
+         kijanilink
       </a>
       All Rights Reserved
     </div><br>
@@ -73,9 +73,9 @@ document.addEventListener("DOMContentLoaded", () => {
   if (brandUsername) brandUsername.textContent = CONFIG.brand.username;
   if (brandFooterTitle) brandFooterTitle.textContent = CONFIG.brand.titleY;
   if (welcomeDashboard)
-    welcomeDashboard.textContent = `Nikmati Pengalaman Internet Terbaik Bersama ${CONFIG.brand.titleY}.`;
+    welcomeDashboard.textContent = `Enjoy the best internet experience with ${CONFIG.brand.titleY}.`;
   if (goodbyeDashboard)
-    goodbyeDashboard.textContent = `Disconnect Bukan Berarti Berpisah, Sampai Jumpa Lagi Di ${CONFIG.brand.titleY}.`;
+    goodbyeDashboard.textContent = `Logging off is not goodbye \u2014 see you again soon on ${CONFIG.brand.titleY}.`;
 
   if (brandFooterInfo) {
     const year = new Date().getFullYear();
@@ -176,23 +176,23 @@ document.addEventListener("DOMContentLoaded", () => {
       const voucherPreview = getVoucherPreview(paketNumber);
 
       const { value: text, dismiss } = await Swal.fire({
-        title: "Preview Pesanan",
+        title: "Order Preview",
         html: `
           ${voucherPreview}
           <div style="margin-top: 20px;">
-            <input type="text" id="orderText" class="swal2-input" value="${defaultText || ""}" placeholder="Masukan text pesanan" style="width: 85%; margin: 0 auto; padding: 10px; font-size: 14px;">
+            <input type="text" id="orderText" class="swal2-input" value="${defaultText || ""}" placeholder="Enter your message" style="width: 85%; margin: 0 auto; padding: 10px; font-size: 14px;">
           </div>
         `,
         showCancelButton: true,
-        confirmButtonText: "Kirim ke WhatsApp",
-        cancelButtonText: "Batal",
-        background: "#2a2b38",
-        color: "#ffeba7",
+        confirmButtonText: "Send via WhatsApp",
+        cancelButtonText: "Cancel",
+        background: "#101014",
+        color: "#ff8a3d",
         width: "400px",
         preConfirm: () => {
           const value = document.getElementById("orderText").value;
           if (!value) {
-            Swal.showValidationMessage("Masukan Text Pesanan");
+            Swal.showValidationMessage("Please enter a message");
             return false;
           }
           return value;
@@ -208,11 +208,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         Swal.fire({
           icon: "success",
-          title: "Pesanan Siap!",
-          html: `<a href="${url}" target="_blank" class="wa-link">Klik Disini Untuk Order Via WhatsApp</a><br>`,
+          title: "Order Ready!",
+          html: `<a href="${url}" target="_blank" class="wa-link">Click here to order via WhatsApp</a><br>`,
           showConfirmButton: false,
-          background: "#2a2b38",
-          color: "#ffeba7",
+          background: "#101014",
+          color: "#ff8a3d",
         });
       }
     });
@@ -288,14 +288,14 @@ function showSocialMedia() {
   // Jika tidak ada social media yang enabled
   if (!socialLinks) {
     socialLinks =
-      '<p style="color: #ffeba7;">Belum ada social media yang tersedia</p>';
+      '<p style="color: #ff8a3d;">Belum ada social media yang tersedia</p>';
   }
 
   Swal.fire({
     title: "Contact Admin",
     html: `
       <div style="text-align: center;">
-        <p style="margin-bottom: 20px; color: #ffeba7;">Ikuti update perkembangan wifi voucher kami!</p>
+        <p style="margin-bottom: 20px; color: #ff8a3d;">Ikuti update perkembangan wifi voucher kami!</p>
         <div style="display: flex; flex-direction: column; gap: 15px; align-items: center;">
           ${socialLinks}
         </div>
@@ -303,8 +303,8 @@ function showSocialMedia() {
     `,
     showConfirmButton: false,
     showCloseButton: false,
-    background: "#2a2b38",
-    color: "#ffeba7",
+    background: "#101014",
+    color: "#ff8a3d",
     width: "400px",
   });
   return false;

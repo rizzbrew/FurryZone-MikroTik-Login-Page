@@ -1,8 +1,8 @@
 <!-- =========================================================
-  FurryZone MikroTik Login Page
-  Desain & Konfigurasi oleh: RizzyFuzz (@rizzlogy_)
-  Instagram: https://instagram.com/rizzlogy_
-  WhatsApp : https://wa.me/6289505648501
+  KIJANILINK MikroTik Login Page
+  Designed for KIJANILINK Hotspot
+  
+  
  ========================================================= -->
 <!doctype html>
 <html lang="en">
@@ -10,14 +10,14 @@
     <meta charset="UTF-8" />
     <title>LOADING</title>
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-    <meta name="author" content="RizzyFuzz" />
+    <meta name="author" content="kijanilink" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="./assets/img/favicon.ico" />
+    <link rel="shortcut icon" href="./assets/img/favicon.svg" />
     <link rel="stylesheet" href="./assets/css/reset.min.css" />
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="stylesheet" href="./assets/css/fontsvie.css" />
     <meta http-equiv="expires" content="-1" />
-    <meta name="theme-color" content="#18181a" />
+    <meta name="theme-color" content="#08080b" />
 
     $(if refresh-timeout)
     <meta http-equiv="refresh" content="$(refresh-timeout-secs)" />
@@ -27,14 +27,14 @@
     <script>
       function openLogout() {
         Swal.fire({
-          title: "Anda yakin ingin logout?",
-          text: "Sesi Internet Anda Akan Dihentikan.",
+          title: "Are you sure you want to log out?",
+          text: "Your internet session will be terminated.",
           icon: "warning",
           showCancelButton: true,
-          confirmButtonText: "Ya, Logout!",
-          cancelButtonText: "Batal",
-          background: "#2a2b38",
-          color: "#ffeba7",
+          confirmButtonText: "Yes, Logout!",
+          cancelButtonText: "Cancel",
+          background: "#101014",
+          color: "#ff8a3d",
         }).then((result) => {
           if (result.isConfirmed) {
             window.location.href = "$(link-logout)";
@@ -54,7 +54,7 @@
         <div class="app-header-logo">
           <div class="logo">
             <span class="logo-icon">
-              <img src="./assets/img/logo.png" alt="RizzyFuzz Logo" />
+              <img src="./assets/img/kijanilink-mark.svg" alt="kijanilink Logo" />
             </span>
             <h1 class="logo-title">
               <span id="brand-title"></span>
@@ -855,9 +855,9 @@
 
         <aside class="app-body-sidebar">
           <section class="payment-section">
-            <h2>Voucher Wifi</h2>
+            <h2>WiFi Vouchers</h2>
             <div class="payment-section-header">
-              <p>Mau Internetan? Pilih Paketmu di Sini!</p>
+              <p>Want to go online? Pick a package here!</p>
               <div>
                 <button class="card-button whatsapp active">
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
@@ -888,7 +888,7 @@
             </div>
 
             <div class="faq">
-              <p>Voucher Bisa Di Beli Di Toko Reseller Terdekat</p>
+              <p>Vouchers are available at our nearest reseller store</p>
             </div>
           </section>
         </aside>
